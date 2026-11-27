@@ -1,0 +1,220 @@
+/* Pulau page — styles are scoped to .pulau-page so they won't affect your header/footer */
+.pulau-page {
+  --pulau-ink: #f5f0e6;
+  --pulau-muted: #c8c0b2;
+  --pulau-gold: #d7b777;
+  --pulau-panel: #17212b;
+  --pulau-deep: #0c131b;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: clamp(32px, 6vw, 76px) clamp(18px, 5vw, 64px);
+  background: var(--pulau-deep);
+  color: var(--pulau-ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.pulau-page *,
+.pulau-page *::before,
+.pulau-page *::after {
+  box-sizing: border-box;
+}
+
+.pulau-intro {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(260px, 0.88fr) minmax(0, 1.12fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 76px);
+}
+
+.pulau-photo-wrap {
+  max-width: 470px;
+  margin: 0 auto;
+}
+
+.pulau-author-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 650px;
+  object-fit: cover;
+  border: 1px solid rgba(215, 183, 119, 0.55);
+  border-radius: 5px;
+  box-shadow: 18px 18px 0 rgba(215, 183, 119, 0.10),
+              0 22px 55px rgba(0, 0, 0, 0.35);
+}
+
+.pulau-intro-copy {
+  padding: 18px 0;
+}
+
+.pulau-page .eyebrow {
+  margin: 0 0 14px;
+  color: var(--pulau-gold);
+  font-family: Arial, sans-serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.pulau-page h1,
+.pulau-page h2 {
+  color: var(--pulau-ink);
+  font-weight: 500;
+  line-height: 1.13;
+}
+
+.pulau-page h1 {
+  max-width: 650px;
+  margin: 0;
+  font-size: clamp(2.15rem, 4.7vw, 4.1rem);
+}
+
+.pulau-lead {
+  max-width: 520px;
+  margin: 24px 0 30px;
+  color: var(--pulau-muted);
+  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+  line-height: 1.7;
+}
+
+.pulau-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 15px 22px;
+  border: 1px solid var(--pulau-gold);
+  border-radius: 3px;
+  background: var(--pulau-gold);
+  color: #17202a;
+  font-family: Arial, sans-serif;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.pulau-cta:hover {
+  transform: translateY(-2px);
+  background: transparent;
+  color: var(--pulau-gold);
+}
+
+.pulau-synopsis,
+.pulau-availability,
+.pulau-trailer {
+  margin-top: clamp(58px, 9vw, 112px);
+}
+
+.pulau-synopsis {
+  width: min(850px, 100%);
+  margin-right: auto;
+  margin-left: auto;
+  padding: clamp(26px, 5vw, 52px);
+  border: 1px solid rgba(215, 183, 119, 0.25);
+  background: linear-gradient(135deg, rgba(255,255,255,0.045), rgba(255,255,255,0.012));
+}
+
+.pulau-page h2 {
+  margin: 0 0 18px;
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+}
+
+.pulau-synopsis > p:last-child,
+.pulau-availability > p {
+  margin: 0;
+  color: var(--pulau-muted);
+  font-size: 1.08rem;
+  line-height: 1.85;
+}
+
+.pulau-availability {
+  width: min(850px, 100%);
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center;
+}
+
+.pulau-availability h2 {
+  margin-bottom: 14px;
+}
+
+.pulau-text-link {
+  display: inline-block;
+  margin-top: 22px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--pulau-gold);
+  color: var(--pulau-gold);
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.pulau-text-link:hover {
+  color: var(--pulau-ink);
+}
+
+.pulau-trailer {
+  width: min(900px, 100%);
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center;
+}
+
+.pulau-trailer h2 {
+  margin-bottom: 26px;
+}
+
+.pulau-video {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 1px solid rgba(215, 183, 119, 0.35);
+  background: #000;
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.28);
+}
+
+.pulau-video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (max-width: 760px) {
+  .pulau-page {
+    width: 100%;
+    padding: 32px 16px 56px;
+  }
+
+  .pulau-intro {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+
+  .pulau-photo-wrap {
+    width: min(100%, 390px);
+  }
+
+  .pulau-intro-copy {
+    padding: 0;
+    text-align: center;
+  }
+
+  .pulau-lead {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .pulau-synopsis {
+    padding: 26px 22px;
+  }
+}
